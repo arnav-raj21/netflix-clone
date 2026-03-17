@@ -1,0 +1,240 @@
+@import url("https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&family=Poppins:wght@700&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  background-color: rgb(0 0 0);
+}
+.main {
+  background-image: url(Assets/images/bg.jpg);
+  height: 70vh;
+  position: relative;
+  background-size: max(1200px, 100vw);
+  background-position: center center;
+  background-repeat: no-repeat;
+  border: 1px solid rgb(145, 19, 19);
+  box-shadow: 20px -15px 20px 14px rgb(188, 56, 56);
+}
+.main .box {
+  height: 70vh;
+  width: 100%;
+  background-color: black;
+  opacity: 0.69;
+  position: absolute;
+  top: 0;
+}
+.nav {
+  height: 62px;
+  max-width: 65vw;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav img {
+  position: relative;
+  z-index: 5;
+  width: 144px;
+}
+.nav button {
+  position: relative;
+  z-index: 10;
+  width: 150px;
+}
+.hero {
+  height: calc(100% - 62px);
+  color: white;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  font-weight: bolder;
+  gap: 15px;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+.hero > :nth-child(1) {
+  font-weight: bolder;
+  font-size: 48px;
+  text-align: center;
+}
+.hero > :nth-child(2) {
+  font-weight: 500;
+  font-size: 20px;
+  text-align: center;
+}
+.hero > :nth-child(3) {
+  font-weight: 400;
+  font-size: 16px;
+  text-align: center;
+}
+.hero:nth-child(4) {
+  font-weight: 400;
+  font-size: 16px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.separate {
+  height: 2px;
+  background-color: darkslategray;
+}
+.btn {
+  background-color: rgba(23, 23, 23, 0.44);
+  color: white;
+  border-color: white;
+  border-radius: 5px;
+  padding: 8px 9px;
+}
+.btn-red-si {
+  background-color: red;
+  font-weight: bold;
+  border-color: red;
+  color: white;
+  padding: 8px 24px;
+  border-radius: 3px;
+}
+.btn-red-gs {
+  background-color: red;
+  font-weight: 400;
+  color: white;
+  border-radius: 4px;
+  padding: 5px 26px;
+  font-size: 20px;
+}
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+.main input {
+  padding: 7px 101px 8px 14px;
+  color: white;
+  font-size: 12px;
+  border-radius: 4px;
+  background-color: rgba(23, 23, 23, 0.7);
+  border: 1px solid rgba(246, 238, 238, 0.5);
+}
+.sec2 h2 {
+  padding: 8px 56px;
+  color: white;
+  font-family: Segoe UI;
+  font-weight: 500;
+  font-size: 24px;
+}
+
+.top10 {
+  display: flex;
+  flex-direction: row;
+  overflow-x: auto;
+}
+::-webkit-scrollbar {
+  display: none;
+}
+.top10 li {
+  margin: 23px;
+  padding: 30px;
+  color: rgb(84, 82, 82);
+  list-style: none;
+}
+.sec3 h2 {
+  font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu,
+    sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  color: white;
+}
+.reason {
+  height: 340px;
+  width: 1064px;
+  background-color: rgb(0, 0, 0);
+  margin-left: 130px;
+  display: flex;
+}
+.container {
+  height: 278px;
+  width: 510px;
+  border-radius: 10px;
+  color: white;
+  background-color: blueviolet;
+
+  margin: 23px;
+}
+.head {
+  font-family: Segoe UI;
+  font-weight: 500;
+  font-size: 24px;
+  margin-top: 20px;
+  margin-left: 20px;
+}
+.description {
+  font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu,
+    sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  margin: 23px;
+}
+
+@media screen and (max-width: 1200px) {
+  .reason {
+    display: flex;
+    flex-wrap: wrap;
+  }
+}
+.faq {
+  background-color: black;
+  color: white;
+  margin: auto;
+}
+.faqbox {
+  display: flex;
+  justify-content: space-between;
+  background-color: #2d2d2d;
+  padding: 24px;
+  max-width: 80vw;
+  margin: auto;
+}
+.faqbox:hover {
+  background-color: #414141;
+  color: white;
+}
+footer {
+  color: white;
+  max-width: 60vw;
+  margin: auto;
+  padding: 60px;
+}
+
+footer .questions {
+  padding: 34px 0;
+}
+
+.footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  color: white;
+}
+
+@media screen and (max-width: 1300px) {
+  .footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+}
+
+.footer a {
+  font-size: 14px;
+  color: white;
+}
+
+.footer-item {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+}
